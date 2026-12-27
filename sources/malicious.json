@@ -5,12 +5,14 @@
     {
       "name": "Phishing Army",
       "description": "Generated every 6 hours from PhishTank, OpenPhish, Cert.pl and PhishFindR reports.",
+      "license_url": "https://phishing.army/license/",
       "url": "https://phishing.army/download/phishing_army_blocklist.txt",
       "format": "domains"
     },
     {
       "name": "OpenPhish",
       "description": "Phishing URL lists",
+      "license_url": "https://openphish.com/terms.html",
       "url": "https://openphish.com/feed.txt",
       "format": "urls"
     },
@@ -27,18 +29,6 @@
       "format": "hosts"
     },
     {
-      "name": "immortal_domains",
-      "description": "immortal_domains",
-      "url": "https://mirror.cedia.org.ec/malwaredomains/immortal_domains.txt",
-      "format": "domains"
-    },
-    {
-      "name": "Mandiant_APT1_Report_Appendix_D",
-      "description": "Mandiant_APT1_Report_Appendix_D",
-      "url": "https://bitbucket.org/ethanr/dns-blacklists/raw/master/bad_lists/Mandiant_APT1_Report_Appendix_D.txt",
-      "format": "domains"
-    },
-    {
       "name": "ut1-blacklists malware",
       "description": "ut1-blacklists malware",
       "url": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/malware/domains",
@@ -51,14 +41,15 @@
       "format": "domains"
     },
     {
-      "name": "shallalist spyware",
-      "description": "shallalist spyware",
-      "url": "https://raw.githubusercontent.com/cbuijs/shallalist/master/spyware/domains",
-      "format": "domains"
-    },
-    {
       "url": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
       "format": "hosts"
+    },
+    {
+      "name": "HaGeZi's Fake - blocks scams, traps, and fake sites!",
+      "description": "This blocklist targets fake stores, fake streaming sites, rip-offs, subscription traps, and similar scams.",
+      "license_url": "https://github.com/hagezi/dns-blocklists/blob/main/LICENSE",
+      "url": "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/wildcard/fake.txt",
+      "format": "domains"
     }
   ],
   "exclusions": [

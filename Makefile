@@ -12,6 +12,7 @@ lint:
 	jsonschema -i sources/dating.json sources/schema.json
 	jsonschema -i sources/gambling.json sources/schema.json
 	jsonschema -i sources/malicious.json sources/schema.json
+	jsonschema -i sources/malicious-wo-pa.json sources/schema.json
 	jsonschema -i sources/piracy.json sources/schema.json
 	jsonschema -i sources/porn.json sources/schema.json
 	jsonschema -i sources/social_networks.json sources/schema.json

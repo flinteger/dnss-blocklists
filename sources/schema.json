@@ -109,7 +109,7 @@
           "type": "string",
           "title": "Filter source data format",
           "description": "Filter source data format.",
-          "enum": ["hosts", "domains", "abp"],
+          "enum": ["hosts", "domains", "abp", "urls"],
           "default": ""
         }
       },
