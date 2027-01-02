@@ -1,0 +1,15 @@
+{
+  "name": "piracy",
+  "description": "Piracy, Copyright infringement etc",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/anti.piracy-onlydomains.txt",
+      "format": "domains"
+    }
+  ],
+  "additionals": [
+  ],
+  "exclusions": [
+    "bittorrent.com"
+  ]
+}
